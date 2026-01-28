@@ -1,0 +1,24 @@
+# Core
+python>=3.10
+pandas
+numpy
+scikit-learn
+
+# Data download
+yfinance
+requests
+
+# Deep learning / Transformers
+torch
+torchvision
+torchaudio
+transformers
+datasets
+accelerate
+
+# Hyperparameter tuning
+ray[tune]
+
+# Plots
+matplotlib
+seaborn
